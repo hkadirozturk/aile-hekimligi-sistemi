@@ -1,0 +1,347 @@
+/* =========================
+   GLOBAL
+========================= */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", Arial;
+    -fx-font-size: 13px;
+    -fx-base: #0f172a;
+    -fx-background-color: linear-gradient(to bottom right, #0b1220, #111827);
+}
+
+/* Genel container padding */
+.container {
+    -fx-padding: 18;
+}
+
+/* =========================
+   CARD / PANEL
+========================= */
+.card {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 22, 0.25, 0, 8);
+}
+
+/* Başlık label */
+.title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #e5e7eb;
+}
+
+/* Açıklama / küçük yazı */
+.muted {
+    -fx-text-fill: rgba(229,231,235,0.75);
+}
+
+/* =========================
+   LABEL
+========================= */
+.label {
+    -fx-text-fill: #e5e7eb;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.text-field, .password-field, .combo-box, .date-picker {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-text-fill: #e5e7eb;
+    -fx-prompt-text-fill: rgba(229,231,235,0.55);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-border-width: 1;
+    -fx-padding: 8 10;
+}
+
+.text-field:focused, .password-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: rgba(99,102,241,0.75);
+    -fx-effect: dropshadow(gaussian, rgba(99,102,241,0.35), 14, 0.2, 0, 0);
+}
+
+.combo-box .list-cell, .combo-box-base .text {
+    -fx-text-fill: #e5e7eb;
+}
+
+/* DatePicker popup */
+.date-picker-popup {
+    -fx-background-color: #0b1220;
+    -fx-border-color: rgba(255,255,255,0.12);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.button {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 9 14;
+    -fx-font-weight: 700;
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: rgba(255,255,255,0.16);
+}
+
+.button:pressed {
+    -fx-translate-y: 1;
+}
+
+/* Primary / Danger buton sınıfları */
+.btn-primary {
+    -fx-background-color: rgba(99,102,241,0.75);
+    -fx-border-color: rgba(99,102,241,0.95);
+}
+
+.btn-primary:hover {
+    -fx-background-color: rgba(99,102,241,0.90);
+}
+
+.btn-danger {
+    -fx-background-color: rgba(239,68,68,0.70);
+    -fx-border-color: rgba(239,68,68,0.95);
+}
+
+.btn-danger:hover {
+    -fx-background-color: rgba(239,68,68,0.86);
+}
+
+/* =========================
+   TABPANE
+========================= */
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-padding: 0 0 10 0;
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.tab {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 12 12 0 0;
+    -fx-border-radius: 12 12 0 0;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-padding: 6 12;
+}
+
+.tab:selected {
+    -fx-background-color: rgba(99,102,241,0.35);
+    -fx-border-color: rgba(99,102,241,0.70);
+}
+
+.tab .tab-label {
+    -fx-text-fill: #e5e7eb;
+    -fx-font-weight: 700;
+}
+
+.tab-content-area {
+    -fx-background-color: transparent;
+}
+
+/* =========================
+   TABLEVIEW
+========================= */
+.table-view {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-padding: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 12;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-size: 34px;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: rgba(229,231,235,0.90);
+    -fx-font-weight: 800;
+}
+
+.table-row-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e5e7eb;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: rgba(255,255,255,0.06);
+}
+
+.table-row-cell:selected {
+    -fx-background-color: rgba(99,102,241,0.30);
+}
+
+.table-cell {
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: rgba(255,255,255,0.06);
+}
+
+/* =========================
+   SEPARATOR
+========================= */
+.separator .line {
+    -fx-border-color: rgba(255,255,255,0.12);
+}
+/* ---- Base ---- */
+.app-root {
+    -fx-background-color: #0b1220;
+    -fx-font-family: "Segoe UI", "Inter", "Arial";
+}
+
+.content {
+    -fx-background-color: transparent;
+}
+
+.header-bar {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(255,255,255,0.08);
+    -fx-border-width: 0 0 1 0;
+}
+
+.page-title {
+    -fx-text-fill: #eaf0ff;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+}
+
+.page-subtitle {
+    -fx-text-fill: rgba(234,240,255,0.75);
+    -fx-font-size: 12px;
+}
+
+.muted {
+    -fx-text-fill: rgba(234,240,255,0.75);
+}
+
+.status-text {
+    -fx-text-fill: rgba(234,240,255,0.85);
+}
+
+/* ---- Card ---- */
+.card {
+    -fx-background-color: rgba(10,15,30,0.71);
+
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 18, 0.2, 0, 8);
+}
+
+/* ---- Controls ---- */
+.label {
+    -fx-text-fill: rgba(234,240,255,0.92);
+}
+
+.text-field, .combo-box, .date-picker, .choice-box {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-text-fill: #eaf0ff;
+}
+
+.combo-box .list-cell, .combo-box-popup .list-view .list-cell {
+    -fx-text-fill: #eaf0ff;
+}
+
+.button {
+    -fx-background-radius: 10;
+    -fx-padding: 8 14;
+    -fx-font-weight: 700;
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-text-fill: #eaf0ff;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-border-radius: 10;
+}
+
+.button:hover {
+    -fx-background-color: rgba(255,255,255,0.14);
+}
+
+.button.primary {
+    -fx-background-color: #2f6bff;
+    -fx-border-color: rgba(255,255,255,0.12);
+}
+
+.button.danger {
+    -fx-background-color: #ff4d4d;
+    -fx-border-color: rgba(255,255,255,0.12);
+}
+
+/* ---- Table ---- */
+.table-view {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: rgba(255,255,255,0.10);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: rgba(255,255,255,0.08);
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-size: 34px;
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: rgba(234,240,255,0.90);
+    -fx-font-weight: 700;
+}
+
+.table-row-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #eaf0ff;
+}
+
+.table-row-cell:filled:selected, .table-row-cell:filled:selected:hover {
+    -fx-background-color: rgba(47,107,255,0.30);
+}
+.logo {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 18, 0.25, 0, 6);
+}
+/* Launcher arkaplan: foto tam ekran */
+
+.launcher-root {
+    -fx-background-image: url("/images/xxxx.jpeg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: cover;
+}
+
+/* Üstteki küçük panel (arka planı kapatmasın) */
+.launcher-card {
+    -fx-background-color: rgba(15, 23, 42, 0.55);
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 22, 0.25, 0, 10);
+}
+

@@ -1,0 +1,8 @@
+5|Ayþegül Anadolu|Kardiyoloji|Turgut Özal Týp Merkezi|true
+6|Ali Baran Doðan|Nöroloji|Turgut Özal Týp Merkezi|true
+7|Edanur Özdemir Yýldýrým|Dermatoloji|Battalgazi Devlet Hastanesi|true
+9|Mikail Yafes Iþýk|Genel Cerrah|Battalgazi Devlet Hastanesi|true
+10|Yaðmur Dilan Doðan|Kardiyoloji|Turgut Özal Týp Merkezi|true
+11|Aylin ETEM|Plastik Cerrahi|Acýbadem Hastanesi|true
+12|Taha Burak Özdemir|Kulak Burun Boðaz|Acýbadem Hastanesi|true
+13|Ateþ Hekimoðlu|Nefroloji|Okan Üniversitesi|true
